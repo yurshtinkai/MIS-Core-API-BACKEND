@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MIS core\\MIS-Core-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\services\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\services\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\models\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\models\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\db\\miscoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\db\\miscoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|d:\\mis core\\mis-core-api\\mis-core-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Services\\Interfaces\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Services\\Interfaces\\IDepartmentService.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Services\\Interfaces\\IDepartmentService.cs",
+              "RelativeToolTip": "MIS-Core-API\\Services\\Interfaces\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T00:55:14Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MIS-Core-API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T05:25:12.914Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Services\\DepartmentService.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "MIS-Core-API\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:28:12.677Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MIS-Core-API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:48:42.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Services\\RoleService.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Services\\RoleService.cs",
+              "RelativeToolTip": "MIS-Core-API\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:50:44.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Program.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Program.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Program.cs",
+              "RelativeToolTip": "MIS-Core-API\\Program.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:37:48.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MISCoreDBContext.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\DB\\MISCoreDBContext.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\DB\\MISCoreDBContext.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\DB\\MISCoreDBContext.cs",
+              "RelativeToolTip": "MIS-Core-API\\DB\\MISCoreDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:28:49.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Departments.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Models\\Departments.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Models\\Departments.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Models\\Departments.cs",
+              "RelativeToolTip": "MIS-Core-API\\Models\\Departments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:22:43.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\MIS core\\MIS-Core-API\\MIS-Core-API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "MIS-Core-API\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:21:06.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

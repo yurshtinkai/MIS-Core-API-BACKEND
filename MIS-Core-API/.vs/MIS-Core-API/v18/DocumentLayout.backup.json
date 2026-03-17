@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|c:\\users\\admin\\desktop\\mis-core\\mis-core-api\\mis-core-api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|c:\\users\\admin\\desktop\\mis-core\\mis-core-api\\mis-core-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|c:\\users\\admin\\desktop\\mis-core\\mis-core-api\\mis-core-api\\services\\interfaces\\ijobrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D63B5682-E406-4227-8BEE-72DCEBD51AB8}|MIS-Core-API\\MIS-Core-API.csproj|solutionrelative:mis-core-api\\services\\interfaces\\ijobrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\MIS-Core-API\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\MIS-Core-API\\Services\\UserService.cs",
+              "RelativeToolTip": "MIS-Core-API\\Services\\UserService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAQwF0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T15:37:07.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\MIS-Core-API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\MIS-Core-API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MIS-Core-API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:56:32.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IJobRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\MIS-Core-API\\Services\\Interfaces\\IJobRequestService.cs",
+              "RelativeDocumentMoniker": "MIS-Core-API\\Services\\Interfaces\\IJobRequestService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\mis-core\\MIS-Core-API\\MIS-Core-API\\Services\\Interfaces\\IJobRequestService.cs",
+              "RelativeToolTip": "MIS-Core-API\\Services\\Interfaces\\IJobRequestService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T08:55:07.493Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

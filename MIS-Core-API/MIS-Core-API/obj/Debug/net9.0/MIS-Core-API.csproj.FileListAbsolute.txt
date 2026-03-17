@@ -1,0 +1,280 @@
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\appsettings.Development.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\appsettings.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.staticwebassets.endpoints.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.exe
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.deps.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.runtimeconfig.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.pdb
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.xml
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\AutoMapper.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Azure.Core.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Azure.Identity.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Newtonsoft.Json.Bson.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.ClientModel.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Memory.Data.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.csproj.AssemblyReference.cache
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.GeneratedMSBuildEditorConfig.editorconfig
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.AssemblyInfoInputs.cache
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.AssemblyInfo.cs
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.csproj.CoreCompileInputs.cache
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.MvcApplicationPartsAssemblyInfo.cs
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.MvcApplicationPartsAssemblyInfo.cache
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.sourcelink.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\scopedcss\bundle\MIS-Core-API.styles.css
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.development.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core.8B6253C7.Up2Date
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\refint\MIS-Core-API.dll
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.xml
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.pdb
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.genruntimeconfig.cache
+D:\MIS core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\ref\MIS-Core-API.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\appsettings.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.staticwebassets.endpoints.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.exe
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.deps.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.runtimeconfig.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.pdb
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.xml
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\AutoMapper.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Newtonsoft.Json.Bson.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.sourcelink.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\scopedcss\bundle\MIS-Core-API.styles.css
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core.8B6253C7.Up2Date
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\refint\MIS-Core-API.dll
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.xml
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.pdb
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Nathaniel-backend\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\ref\MIS-Core-API.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\appsettings.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.staticwebassets.endpoints.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.exe
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.deps.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.runtimeconfig.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.pdb
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\MIS-Core-API.xml
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\AutoMapper.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Newtonsoft.Json.Bson.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.AssemblyInfo.cs
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\scopedcss\bundle\MIS-Core-API.styles.css
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core.8B6253C7.Up2Date
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\refint\MIS-Core-API.dll
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.xml
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.pdb
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\MIS-Core-API.genruntimeconfig.cache
+C:\Users\Admin\Desktop\mis-core\MIS-Core-API\MIS-Core-API\obj\Debug\net9.0\ref\MIS-Core-API.dll

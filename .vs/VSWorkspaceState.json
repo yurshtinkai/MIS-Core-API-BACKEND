@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MIS-Core-API",
+    "\\MIS-Core-API\\MIS-Core-API",
+    "\\MIS-Core-API\\MIS-Core-API\\Controllers",
+    "\\MIS-Core-API\\MIS-Core-API\\DB",
+    "\\MIS-Core-API\\MIS-Core-API\\Files",
+    "\\MIS-Core-API\\MIS-Core-API\\Services"
+  ],
+  "SelectedNode": "\\MIS-Core-API\\MIS-Core-API\\Services\\UserService.cs",
+  "PreviewInSolutionExplorer": false
+}

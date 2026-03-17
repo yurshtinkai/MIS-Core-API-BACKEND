@@ -1,0 +1,438 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MIS-Core-API</name>
+    </assembly>
+    <members>
+        <member name="T:MIS_Core_API.Controllers.DepartmentController">
+            <summary>
+            Department endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DepartmentController.#ctor(MIS_Core_API.Services.Interfaces.IDepartmentService)">
+            <summary>
+            primary controller constructor
+            </summary>
+            <param name="departmentService"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DepartmentController.GetDepartments">
+            <summary>
+            Get department records
+            </summary>
+            <returns>list of departments</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DepartmentController.GetDepartment(System.Int32)">
+            <summary>
+            Get department record by ID
+            </summary>
+            <param name="id">The ID of the department to get.</param>
+            <returns>A single department record</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DepartmentController.AddDepartment(MIS_Core_API.Models.Department)">
+            <summary>
+            Add a new department record
+            </summary>
+            <param name="department">The department object to add. Must include DepartmentName, DepartmentCode, and DepartmentHead.</param>
+            <returns>add record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DepartmentController.UpdateDepartment(MIS_Core_API.Models.Department)">
+            <summary>
+            Update an existing department record
+            </summary>
+            <param name="department">The department object with updated details. Must include DepartmentID, DepartmentName, DepartmentCode, and DepartmentHead.</param>
+            <returns>update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DepartmentController.DeleteDepartment(System.Int32)">
+            <summary>
+            Delete department record (soft delete)
+            </summary>
+            <param name="id">The ID of the department to delete.</param>
+            <returns>delete record status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.DivisionController">
+            <summary>
+            Division endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DivisionController.#ctor(MIS_Core_API.Services.Interfaces.IDivisionService)">
+            <summary>
+            primary controller constructor
+            </summary>
+            <param name="divisionService"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DivisionController.GetDivisions">
+            <summary>
+            Get division records
+            </summary>
+            <returns>list of divisions</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DivisionController.GetDivision(System.Int32)">
+            <summary>
+            Get a single division record
+            </summary>
+            <param name="id"></param>
+            <returns>A single division record</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DivisionController.AddDivision(MIS_Core_API.Models.Division)">
+            <summary>
+            Add division record
+            </summary>
+            <param name="division"></param>
+            <returns>add record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DivisionController.UpdateDivision(MIS_Core_API.Models.Division)">
+            <summary>
+            Update division record
+            </summary>
+            <param name="division"></param>
+            <returns>update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.DivisionController.DeleteDivision(System.Int32)">
+            <summary>
+            Delete division record (soft delete)
+            </summary>
+            <param name="id"></param>
+            <returns>delete record status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.ExternalofficesController">
+            <summary>
+            External Office endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.ExternalofficesController.#ctor(MIS_Core_API.Services.Interfaces.IExternalofficeService)">
+            <summary>
+            primary controller constructor
+            </summary>
+            <param name="externalofficeService"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.ExternalofficesController.GetExternaloffices">
+            <summary>
+            Get external office records
+            </summary>
+            <returns>list of external offices</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.ExternalofficesController.GetExternaloffice(System.Int32)">
+            <summary>
+            Get external office record by ID
+            </summary>
+            <param name="id">The ID of the external office to get.</param>
+            <returns>A single external office record</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.ExternalofficesController.AddExternaloffice(MIS_Core_API.Models.Externaloffice)">
+            <summary>
+            Add a new external office record
+            </summary>
+            <param name="externalOffice">The external office object to add. Must include OfficeName, ContactPerson, ContactNo, and EmailAddress.</param>
+            <returns>add record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.ExternalofficesController.UpdateExternaloffice(MIS_Core_API.Models.Externaloffice)">
+            <summary>
+            Update an existing external office record
+            </summary>
+            <param name="externalOffice">The external office object with updated details. Must include ExternalofficeID, OfficeName, and other contact details.</param>
+            <returns>update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.ExternalofficesController.DeleteExternaloffice(System.Int32)">
+            <summary>
+            Delete external office record (hard delete)
+            </summary>
+            <param name="id">The ID of the external office to delete.</param>
+            <returns>delete record status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.JobRequestController">
+            <summary>
+            Job Request Management endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetAllJobRequests(System.String,System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <summary>
+            Get all job requests with optional filters
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetMyJobRequests">
+            <summary>
+            Get current user's job requests
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetJobRequestById(System.Int32)">
+            <summary>
+            Get single job request by ID
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.CreateJobRequest(MIS_Core_API.Models.DataTransferObjects.CreateJobRequestDTO)">
+            <summary>
+            Create new job request
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.UpdateJobRequest(System.Int32,MIS_Core_API.Models.DataTransferObjects.UpdateJobRequestDTO)">
+            <summary>
+            Update job request
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.AssignJobRequest(System.Int32,MIS_Core_API.Models.DataTransferObjects.AssignJobRequestDTO)">
+            <summary>
+            Assign job request to IT staff
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.UpdateJobRequestStatus(System.Int32,MIS_Core_API.Models.DataTransferObjects.UpdateJobRequestStatusDTO)">
+            <summary>
+            Update job request status
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.DeleteJobRequest(System.Int32)">
+            <summary>
+            Delete job request
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetPendingApprovals">
+            <summary>
+            Get pending approvals
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.ApproveJobRequest(System.Int32,MIS_Core_API.Models.DataTransferObjects.ApproveRejectJobRequestDTO)">
+            <summary>
+            Approve job request
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.RejectJobRequest(System.Int32,MIS_Core_API.Models.DataTransferObjects.ApproveRejectJobRequestDTO)">
+            <summary>
+            Reject job request
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.UploadAttachment(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Upload attachment for job request
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetCategories">
+            <summary>
+            Get job request categories
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetPriorities">
+            <summary>
+            Get job request priorities
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.JobRequestController.GetStatuses">
+            <summary>
+            Get job request statuses
+            </summary>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.NationalofficeController">
+            <summary>
+            National Office endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.NationalofficeController.#ctor(MIS_Core_API.Services.Interfaces.INationalofficeService)">
+            <summary>
+            primary controller constructor
+            </summary>
+            <param name="nationalofficeService"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.NationalofficeController.GetNationaloffices">
+            <summary>
+            Get national office records
+            </summary>
+            <returns>list of national offices</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.NationalofficeController.GetNationaloffice(System.Int32)">
+            <summary>
+            Get national office record by ID
+            </summary>
+            <param name="id">The ID of the national office to get.</param>
+            <returns>A single national office record</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.NationalofficeController.AddNationaloffice(MIS_Core_API.Models.NationalOffice)">
+            <summary>
+            Add a new national office record
+            </summary>
+            <param name="nationalOffice">The national office object to add. Must include OfficeName and OfficeCode.</param>
+            <returns>add record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.NationalofficeController.UpdateNationaloffice(MIS_Core_API.Models.NationalOffice)">
+            <summary>
+            Update an existing national office record
+            </summary>
+            <param name="nationalOffice">The national office object with updated details. Must include NationalOfficeID, OfficeName, and OfficeCode.</param>
+            <returns>update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.NationalofficeController.DeleteNationaloffice(System.Int32)">
+            <summary>
+            Delete national office record (hard delete)
+            </summary>
+            <param name="id">The ID of the national office to delete.</param>
+            <returns>delete record status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.PersonUserController">
+            <summary>
+            PersonUser endpoints for managing employee users
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.PersonUserController.GetAllPersonUsers">
+            <summary>
+            Get all person users
+            </summary>
+            <returns>List of person users</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.PersonUserController.GetPersonUser(System.Int32)">
+            <summary>
+            Get person user by ID
+            </summary>
+            <param name="id">PersonUserID</param>
+            <returns>Person user details</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.PersonUserController.CreatePersonUser(MIS_Core_API.Models.DataTransferObjects.CreatePersonUserDTO)">
+            <summary>
+            Create new person user
+            </summary>
+            <param name="dto">Create person user data</param>
+            <returns>Creation status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.PersonUserController.UpdatePersonUser(System.Int32,MIS_Core_API.Models.DataTransferObjects.UpdatePersonUserDTO)">
+            <summary>
+            Update person user
+            </summary>
+            <param name="id">PersonUserID</param>
+            <param name="dto">Update person user data</param>
+            <returns>Update status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.PersonUserController.DeletePersonUser(System.Int32)">
+            <summary>
+            Delete person user (soft delete)
+            </summary>
+            <param name="id">PersonUserID</param>
+            <returns>Delete status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.RoleController">
+            <summary>
+            Role endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.RoleController.#ctor(MIS_Core_API.Services.Interfaces.IRoleService)">
+            <summary>
+            primary controller constructor
+            </summary>
+            <param name="roleService"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.RoleController.GetRoles">
+            <summary>
+            Get role records
+            </summary>
+            <returns>list of roles</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.RoleController.AddRole(MIS_Core_API.Models.Role)">
+            <summary>
+            Add role record
+            </summary>
+            <param name="role"></param>
+            <returns>add record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.RoleController.UpdateRole(MIS_Core_API.Models.Role)">
+            <summary>
+            Update role record
+            </summary>
+            <param name="role"></param>
+            <returns>update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.RoleController.UpdateRole(System.Int32,System.Boolean)">
+            <summary>
+            Update role status record
+            </summary>
+            <param name="id"></param>
+            <param name="status"></param>
+            <returns>update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.RoleController.DeleteRole(System.Int32)">
+            <summary>
+            Delete role record
+            </summary>
+            <param name="id"></param>
+            <returns>delete record status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.SchoolController">
+            <summary>
+            School endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.SchoolController.#ctor(MIS_Core_API.Services.Interfaces.ISchoolService)">
+            <summary>
+            Primary controller constructor
+            </summary>
+            <param name="schoolService"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.SchoolController.GetSchools">
+            <summary>
+            Get all school records
+            </summary>
+            <returns>List of schools</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.SchoolController.GetSchool(System.Int32)">
+            <summary>
+            Get a school record by ID
+            </summary>
+            <param name="id"></param>
+            <returns>School record</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.SchoolController.AddSchool(MIS_Core_API.Models.School)">
+            <summary>
+            Add a new school record
+            </summary>
+            <param name="school"></param>
+            <returns>Add record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.SchoolController.UpdateSchool(MIS_Core_API.Models.School)">
+            <summary>
+            Update an existing school record
+            </summary>
+            <param name="school"></param>
+            <returns>Update record status</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.SchoolController.DeleteSchool(System.Int32)">
+            <summary>
+            Delete a school record
+            </summary>
+            <param name="id"></param>
+            <returns>Delete record status</returns>
+        </member>
+        <member name="T:MIS_Core_API.Controllers.UserController">
+            <summary>
+            User endpoints
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.UserController.#ctor(MIS_Core_API.Services.Interfaces.IUserService,MIS_Core_API.DB.MISCoreDBContext)">
+            <summary>
+            primary controller constructor
+            </summary>
+            <param name="userService"></param>
+            <param name="dbContext"></param>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.UserController.AuthenticateUser(MIS_Core_API.Models.DataTransferObjects.LoginDTO)">
+            <summary>
+            Authenticate user
+            </summary>
+            <param name="loginData"></param>
+            <returns>authenticated user view model</returns>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.UserController.GetProfile">
+            <summary>
+            Get current user's profile
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.UserController.UpdateProfile(MIS_Core_API.Models.DataTransferObjects.UpdateProfileDTO)">
+            <summary>
+            Update current user's profile
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.UserController.ChangePassword(MIS_Core_API.Models.DataTransferObjects.ChangePasswordDTO)">
+            <summary>
+            Change password
+            </summary>
+        </member>
+        <member name="M:MIS_Core_API.Controllers.UserController.UploadPhoto(Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Upload profile photo
+            </summary>
+        </member>
+    </members>
+</doc>
